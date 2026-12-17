@@ -231,7 +231,7 @@ def seed_database():
                 email="admin@institution.edu",
                 full_name="Super Administrator",
                 role="SUPER_ADMIN",
-                hashed_password=hash_password("ChangeMe123!"),
+                hashed_password=hash_password("vignan123"),
                 must_change_password=True,
                 mfa_enabled=False,
             )
